@@ -66,8 +66,8 @@ class AuthController
 
             if ($password === '') {
                 $errors[] = 'Password không được để trống.';
-            } elseif ($passwordLength < 6 || $passwordLength > 10) {
-                $errors[] = 'Độ dài Password phải nằm trong khoảng 6 đến 10 ký tự.';
+            } elseif ($passwordLength < 6) {
+                $errors[] = 'Password phải có tối thiểu 6 ký tự.';
             }
 
             if (!$errors) {
